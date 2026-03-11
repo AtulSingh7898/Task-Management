@@ -1,0 +1,31 @@
+.page {
+  min-height: 100vh;
+  background: var(--bg);
+}
+
+.main {
+  padding-top: 32px;
+  padding-bottom: 60px;
+}
+
+.header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 28px;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.greeting {
+  font-size: 30px;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+}
+
+.subtext {
+  color: var(--text-secondary);
+  font-size: 15px;
+}
